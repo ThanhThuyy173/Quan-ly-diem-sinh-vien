@@ -111,4 +111,4 @@ st.pyplot(fig)
 
 # 6. Hiển thị họ tên và MSSV ở cuối trang với kích thước chữ nhỏ
 st.markdown("---")
-st.caption("Người thực hiện: Lê Thị Thanh Thúy - MSSV: 082308002216")
+st.caption("Người thực hiện: Lê Thị Thanh  - MSSV: 082308002216")
